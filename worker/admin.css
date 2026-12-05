@@ -1,0 +1,47 @@
+.admin-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 20px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.admin-tabs a {
+  padding: 8px 13px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  color: #cbd5e1;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+}
+.admin-tabs a.active {
+  background: #eef1f6;
+  color: #0c1017;
+  border-color: #eef1f6;
+}
+.admin-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.admin-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.admin-row small { display: block; color: var(--muted); font-size: 11px; margin-top: 3px; }
+.admin-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+.admin-actions form { margin: 0; }
+.inline-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px; align-items: end; }
+.triple { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.checkrow { display: flex; align-items: center; gap: 8px; margin: 10px 0; font-size: 13px; cursor: pointer; }
+.checkrow input[type=checkbox] { width: auto; margin: 0; }
+code { background: #0a0d14; padding: 2px 6px; border-radius: 5px; font-size: 12px; border: 1px solid var(--line); }

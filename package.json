@@ -1,0 +1,17 @@
+{
+  "name": "ethereal-key-gateway-v5",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "description": "ETHEREAL KEY GATEWAY V5 — ELITE ULTIMATE for Cloudflare Workers & D1",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate": "wrangler d1 migrations apply ethereal-key-gateway-v5 --remote",
+    "db:migrate:local": "wrangler d1 migrations apply ethereal-key-gateway-v5 --local",
+    "test": "node tests/test_v5.mjs && python3 tests/check_schema.py"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
